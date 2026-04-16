@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: core-svc-5789
+  namespace: MendPerformance
+  annotations:
+    github.com/project-slug: MendPerformance/core-svc-5789
+spec:
+  type: service
+  lifecycle: unknown
+  owner: mend.io
